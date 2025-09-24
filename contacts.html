@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us - Karicger</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="logo">
+      <h1>Karicger</h1>
+    </div>
+    <nav class="nav">
+      <a href="index.html">Гланая</a>
+      <a href="about.html">О нас</a>
+      <a href="contacts.html" class="active">Контакты</a>
+    </nav>
+    <div class="search-bar">
+      <input type="text" id="searchInput" placeholder="Поиск товаров..." />
+      <button id="searchBtn"><i class="fas fa-search"></i></button>
+    </div>
+    <div class="cart">
+      <i class="fas fa-shopping-cart"></i>
+      <span class="cart-count">0</span>
+    </div>
+  </header>
+
+  <!-- Contact Section -->
+  <section class="contact-section">
+    <h2>Свяжитесь с нами</h2>
+    <div class="contact-content">
+      <p>
+        Мы будем рады вашему звонку! Если у вас есть вопросы о нашей продукции,
+        нужна помощь с заказом или просто хотите поздороваться — напишите нам.
+      </p>
+
+      <div class="contact-info">
+        <div>
+          <h3>📍 Адресс</h3>
+          <p>Красная площадь, 1<br>Москва, Росиия<br>109012</p>
+        </div>
+        <div>
+          <h3>📞 Телефон</h3>
+          <p>+7 (495) 123-45-67<br>+7 (987) 654-32-10</p>
+        </div>
+        <div>
+          <h3>📧 Email</h3>
+          <p>hello@karicger.com<br>support@karicger.com</p>
+        </div>
+        <div>
+          <h3>🕒 Hours</h3>
+          <p>Пон-Пят: 9AM - 8PM<br>Суб-Вос: 10AM - 6PM</p>
+        </div>
+      </div>
+
+      <form id="contactForm" style="margin-top: 2rem;">
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1rem;">
+          <input type="text" placeholder="Ваше имя" required style="padding: 0.8rem; border: 1px solid #ddd; border-radius: 6px;">
+          <input type="email" placeholder="Ваш Email" required style="padding: 0.8rem; border: 1px solid #ddd; border-radius: 6px;">
+        </div>
+        <input type="text" placeholder="Тема" style="width: 100%; padding: 0.8rem; margin-bottom: 1rem; border: 1px solid #ddd; border-radius: 6px;">
+        <textarea placeholder="Ваше сообщение" rows="5" required style="width: 100%; padding: 0.8rem; border: 1px solid #ddd; border-radius: 6px; resize: vertical;"></textarea>
+        <button type="submit" style="margin-top: 1rem; padding: 0.8rem 2rem; background-color: #d86f5c; color: white; border: none; border-radius: 6px; cursor: pointer; font-weight: 500;">Отправить</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2024 Karicger. Все права защищены.</p>
+  </footer>
+
+  <!-- Cart Sidebar -->
+  <div id="cartSidebar" class="cart-sidebar">
+    <div class="cart-header">
+      <h3>Ваша корзина</h3>
+      <button class="close-btn" onclick="toggleCartSidebar()">×</button>
+    </div>
+    <div id="cartItems" class="cart-items">
+      <!-- Сюда будут подставляться товары -->
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total-row">
+        <span>Итог:</span>
+        <span id="cartTotalSidebar">0.00</span>
+      </div>
+      <button class="checkout-btn">Оплатить</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <script>
+    // Простая обработка формы
+    document.getElementById('contactForm')?.addEventListener('submit', function(e) {
+      e.preventDefault();
+      alert('Спасибо что отправили сообщение! Ваше писмо было отправлено.');
+      this.reset();
+    });
+  </script>
+</body>
+</html>

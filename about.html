@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>О нас - Karicger</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="logo">
+      <h1>Karicger</h1>
+    </div>
+    <nav class="nav">
+      <a href="index.html">Главная</a>
+      <a href="about.html" class="active">О нас</a>
+      <a href="contacts.html">Контакты</a>
+    </nav>
+    <div class="search-bar">
+      <input type="text" id="searchInput" placeholder="Поиск товаров..." />
+      <button id="searchBtn"><i class="fas fa-search"></i></button>
+    </div>
+    <div class="cart">
+      <i class="fas fa-shopping-cart"></i>
+      <span class="cart-count">0</span>
+    </div>
+  </header>
+
+  <!-- About Section -->
+  <section class="about-section">
+    <h2>О нас</h2>
+    <div class="about-content">
+      <p>
+        Добро пожаловать <strong>Karicger</strong> — ваш уютный уголок, где вы найдете натуральные деликатесы, домашние сладости и полезные лакомства.  
+        Основанная в 2020 году, мы верим в силу простых и натуральных ингредиентов, которые приносят радость к вашему столу.
+      </p>
+      <p>
+        Наша команда увлеченных пекарей и собирателей отбирает лучшие местные продукты, мёд, орехи и молочные продукты для создания незабываемых вкусов.
+        Каждый продукт приготовлен с любовью, заботой и капелькой волшебства.
+      </p>
+      <p>
+        Мы гордимся тем, что находимся в самом сердце Москвы, где традиции встречаются с инновациями.
+      </p>
+
+      <!-- Карта Москвы -->
+      <div class="map-container">
+        <!-- Яндекс.Карта с центром на Красной площади -->
+        <iframe
+          src="https://yandex.ru/map-widget/v1/?um=constructor%3A5e9c5f7a2d7b4e0e9c5f7a2d7b4e0e9c5f7a2d7b4e0e9c5f7a2d7b4e0e9c5f7a&amp;source=constructor"
+          frameborder="0"
+          allowfullscreen>
+        </iframe>
+      </div>
+
+      <p>
+        Посетите наш флагманский магазин или закажите онлайн — мы доставим тепло и вкус к вашему порогу.
+      </p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2024 Karicger. Все права защищены.</p>
+  </footer>
+
+  <!-- Cart Sidebar -->
+  <div id="cartSidebar" class="cart-sidebar">
+    <div class="cart-header">
+      <h3>Ваша корзина</h3>
+      <button class="close-btn" onclick="toggleCartSidebar()">×</button>
+    </div>
+    <div id="cartItems" class="cart-items">
+      <!-- Сюда будут подставляться товары -->
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total-row">
+        <span>Итог:</span>
+        <span id="cartTotalSidebar">0.00</span>
+      </div>
+      <button class="checkout-btn">Оплатить</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
